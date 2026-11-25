@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "check_name",
+  "status",
+  "po_value",
+  "quotation_value",
+  "so_value",
+  "remark"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "check_name",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Check",
+   "options": "Customer name\nGSTIN\nBilling address\nShip-to address\nProduct code\nQty / rate\nDiscount\nP&F / charges\nGrand total\nPayment terms\nWarranty\nJurisdiction / LD\nValidity / PO reference",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Match\nReview\nMismatch",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "po_value",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "PO Value"
+  },
+  {
+   "columns": 2,
+   "fieldname": "quotation_value",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Quotation Value"
+  },
+  {
+   "columns": 2,
+   "fieldname": "so_value",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Sales Order Value"
+  },
+  {
+   "columns": 1,
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-25 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Engineering",
+ "name": "PO Match Check Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
