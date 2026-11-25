@@ -5,6 +5,7 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "tab_details",
   "naming_series",
   "sales_order",
   "quotation",
@@ -32,9 +33,16 @@
   "section_notes",
   "summary",
   "action_points",
-  "amended_from"
+  "amended_from",
+  "tab_match_board",
+  "match_board"
  ],
  "fields": [
+  {
+   "fieldname": "tab_details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
   {
    "default": "PMC-.YYYY.-",
    "fieldname": "naming_series",
@@ -214,11 +222,21 @@
    "options": "PO Match Check",
    "print_hide": 1,
    "read_only": 1
+  },
+  {
+   "fieldname": "tab_match_board",
+   "fieldtype": "Tab Break",
+   "label": "Match Board"
+  },
+  {
+   "fieldname": "match_board",
+   "fieldtype": "HTML",
+   "label": "Match Board"
   }
  ],
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-25 12:00:00.000000",
+ "modified": "2026-11-25 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Engineering",
  "name": "PO Match Check",
