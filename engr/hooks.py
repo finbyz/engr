@@ -236,6 +236,13 @@ from erpnext.selling.doctype.quotation import quotation
 from engr.engineering.doc_events.quotation import _make_sales_order
 quotation._make_sales_order = _make_sales_order
 
+# Ensure all users with Meeting permission can list and view all Meetings
+before_request = ["engr.engineering.override.meeting.apply_meeting_permission_override"]
+before_job = ["engr.engineering.override.meeting.apply_meeting_permission_override"]
+
+from engr.engineering.override.meeting import apply_meeting_permission_override
+apply_meeting_permission_override()
+
 fixtures = [
     {
         "dt": "Custom Field",
