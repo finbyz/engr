@@ -355,7 +355,7 @@ def send_proforma_invoice_mails():
     cnt = 0
     customers = get_customers()
 
-    sender = formataddr(("Innovative Technologies", "accounts@innotech.co.in"))
+    sender = formataddr(("Innovative Technologies", "donotreply@innotech.co.in"))
     for customer in customers:
         print(customer)
         attachments, outstanding, actual_amount, net_amount,recipients = [], [], [], [], []
@@ -408,7 +408,7 @@ def send_proforma_invoice_mails():
                 recipients=recipients,
                 cc = '',
                 subject = 'Overdue Invoices: ' + customer,
-                sender = 'accounts@innotech.co.in',
+                sender = 'donotreply@innotech.co.in',
                 message = message,
                 attachments = attachments
             )
